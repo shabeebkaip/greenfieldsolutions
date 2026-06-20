@@ -1,0 +1,189 @@
+@layer utilities {
+
+  /* ================================================================
+     TYPOGRAPHY
+     ================================================================ */
+
+  .display-xl {
+    font-family: var(--gf-font-heading);
+    font-size: clamp(3.5rem, 5vw + 1rem, 6rem);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    color: var(--gf-text-primary);
+  }
+
+  .display-lg {
+    font-family: var(--gf-font-heading);
+    font-size: clamp(2.75rem, 4vw + 0.5rem, 4.5rem);
+    font-weight: 700;
+    line-height: 1.07;
+    letter-spacing: -0.025em;
+    color: var(--gf-text-primary);
+  }
+
+  .heading-xl {
+    font-family: var(--gf-font-heading);
+    font-size: clamp(2.25rem, 3vw + 0.5rem, 3.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--gf-text-primary);
+  }
+
+  .heading-lg {
+    font-family: var(--gf-font-heading);
+    font-size: clamp(1.75rem, 2vw + 0.5rem, 2.5rem);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    color: var(--gf-text-primary);
+  }
+
+  .heading-md {
+    font-family: var(--gf-font-heading);
+    font-size: clamp(1.25rem, 1.5vw + 0.25rem, 1.75rem);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: var(--gf-text-primary);
+  }
+
+  .body-lg {
+    font-family: var(--gf-font-body);
+    font-size: clamp(1.0625rem, 0.5vw + 0.75rem, 1.25rem);
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--gf-text-secondary);
+  }
+
+  .body-md {
+    font-family: var(--gf-font-body);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.65;
+    color: var(--gf-text-secondary);
+  }
+
+  .caption {
+    font-family: var(--gf-font-body);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+    color: var(--gf-text-secondary);
+  }
+
+  /* ================================================================
+     GLASS NAVBAR
+     ================================================================ */
+
+  .glass-navbar {
+    background-color: rgb(255 255 255 / 0.88);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border-bottom: 1px solid rgb(255 255 255 / 0.25);
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.05), 0 4px 16px -4px rgb(0 0 0 / 0.08);
+  }
+
+  /* ================================================================
+     BRAND BACKGROUND
+     ================================================================ */
+
+  .bg-brand-gradient {
+    background-image: var(--gf-gradient-primary);
+  }
+
+  /* ================================================================
+     SECTION LABEL
+     ================================================================ */
+
+  .section-label {
+    font-family: var(--gf-font-body);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gf-brand-primary);
+  }
+
+  /* ================================================================
+     SECTION SPACING
+     ================================================================ */
+
+  .section-spacing {
+    padding-block: var(--gf-section-mobile);
+
+    @media (min-width: 768px) {
+      padding-block: var(--gf-section-desktop);
+    }
+  }
+
+  .hero-section {
+    padding-top: calc(var(--gf-navbar-height) + 56px);
+    padding-bottom: 56px;
+    min-height: 100vh;
+
+    @media (min-width: 768px) {
+      padding-top: calc(var(--gf-navbar-height) + 80px);
+      padding-bottom: 80px;
+    }
+  }
+
+  /* ================================================================
+     LAYOUT CONTAINERS
+     ================================================================ */
+
+  .hero-container {
+    width: 92vw;
+    max-width: 2200px;
+    margin-inline: auto;
+  }
+
+  .section-container {
+    width: 90vw;
+    max-width: 1800px;
+    margin-inline: auto;
+  }
+
+  .content-container {
+    width: 100%;
+    max-width: 760px;
+    margin-inline: auto;
+  }
+
+  /* ================================================================
+     CARD UTILITIES
+     ================================================================ */
+
+  .card-base {
+    border: 1px solid var(--border);
+    border-radius: var(--gf-radius-md);
+    background-color: var(--gf-bg-white);
+    box-shadow: var(--gf-shadow-sm);
+  }
+
+  .card-hover {
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--gf-shadow-brand);
+  }
+
+  /* ================================================================
+     SCROLL UTILITIES
+     ================================================================ */
+
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}

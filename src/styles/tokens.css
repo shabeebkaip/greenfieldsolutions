@@ -1,0 +1,39 @@
+:root {
+  /* Brand Colors */
+  --gf-brand-primary: #0891D1;
+  --gf-brand-secondary: #22C55E;
+
+  /* Text Colors */
+  --gf-text-primary: #0F172A;
+  --gf-text-secondary: #475569;
+
+  /* Background Colors */
+  --gf-bg-white: #FFFFFF;
+  --gf-bg-soft: #F8FAFC;
+  --gf-bg-accent: #EEF6FF;
+
+  /* Radius System */
+  --gf-radius-sm: 12px;
+  --gf-radius-md: 16px;
+  --gf-radius-lg: 24px;
+
+  /* Navbar */
+  --gf-navbar-height: 88px;
+
+  /* Section Spacing */
+  --gf-section-desktop: 120px;
+  --gf-section-mobile: 80px;
+
+  /* Font Families (resolved via next/font variables) */
+  --gf-font-heading: var(--font-space-grotesk, 'Space Grotesk', sans-serif);
+  --gf-font-body: var(--font-sans, 'Inter', sans-serif);
+
+  /* Gradients */
+  --gf-gradient-primary: linear-gradient(135deg, var(--gf-brand-primary) 0%, var(--gf-brand-secondary) 100%);
+  --gf-gradient-primary-subtle: linear-gradient(135deg, oklch(from var(--gf-brand-primary) l c h / 0.08) 0%, oklch(from var(--gf-brand-secondary) l c h / 0.08) 100%);
+
+  /* Brand Shadow Palette */
+  --gf-shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.06), 0 1px 2px -1px rgb(0 0 0 / 0.04);
+  --gf-shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.08), 0 2px 6px -2px rgb(0 0 0 / 0.05);
+  --gf-shadow-brand: 0 20px 40px -12px rgb(8 145 209 / 0.15), 0 4px 12px -4px rgb(0 0 0 / 0.08);
+}
